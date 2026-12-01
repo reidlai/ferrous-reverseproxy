@@ -51,6 +51,9 @@ routes:
     upstream: "agent"
     strip_prefix: false
     unbuffered_streaming: true
+  - prefix: "/v1/skills"
+    upstream: "agent"
+    strip_prefix: false
   - prefix: "/"
     upstream: "frontend"
     strip_prefix: false
